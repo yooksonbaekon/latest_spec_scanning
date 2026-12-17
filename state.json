@@ -1,5 +1,5 @@
 {
-  "file_count": 17115,
+  "file_count": 17117,
   "files": {
     "Rel-10/21_series/21101-a50.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-10/21_series/21101-a50.zip"
@@ -22102,8 +22102,8 @@
     "Rel-15/38_series/38305-fa0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-15/38_series/38305-fa0.zip"
     },
-    "Rel-15/38_series/38306-ft0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-15/38_series/38306-ft0.zip"
+    "Rel-15/38_series/38306-fu0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-15/38_series/38306-fu0.zip"
     },
     "Rel-15/38_series/38307-fb0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-15/38_series/38307-fb0.zip"
@@ -26851,8 +26851,8 @@
     "Rel-16/38_series/38215-g70.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38215-g70.zip"
     },
-    "Rel-16/38_series/38300-gm0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38300-gm0.zip"
+    "Rel-16/38_series/38300-gn0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38300-gn0.zip"
     },
     "Rel-16/38_series/38304-gb0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38304-gb0.zip"
@@ -26860,8 +26860,8 @@
     "Rel-16/38_series/38305-ga0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38305-ga0.zip"
     },
-    "Rel-16/38_series/38306-gp0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38306-gp0.zip"
+    "Rel-16/38_series/38306-gq0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38306-gq0.zip"
     },
     "Rel-16/38_series/38307-gg0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-16/38_series/38307-gg0.zip"
@@ -31060,8 +31060,8 @@
     "Rel-17/33_series/33107-h00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/33_series/33107-h00.zip"
     },
-    "Rel-17/33_series/33108-h40.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/33_series/33108-h40.zip"
+    "Rel-17/33_series/33108-h50.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/33_series/33108-h50.zip"
     },
     "Rel-17/33_series/33110-h00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/33_series/33110-h00.zip"
@@ -31324,17 +31324,17 @@
     "Rel-17/34_series/34131-h00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34131-h00.zip"
     },
-    "Rel-17/34_series/34229-1-h21.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-1-h21.zip"
+    "Rel-17/34_series/34229-1-h30.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-1-h30.zip"
     },
-    "Rel-17/34_series/34229-2-h31.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-2-h31.zip"
+    "Rel-17/34_series/34229-2-h40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-2-h40.zip"
     },
-    "Rel-17/34_series/34229-3-h70.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-3-h70.zip"
+    "Rel-17/34_series/34229-3-h80.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-3-h80.zip"
     },
-    "Rel-17/34_series/34229-5-h30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-5-h30.zip"
+    "Rel-17/34_series/34229-5-h40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34229-5-h40.zip"
     },
     "Rel-17/34_series/34926-h00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/34_series/34926-h00.zip"
@@ -31969,8 +31969,8 @@
     "Rel-17/38_series/38215-h50.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38215-h50.zip"
     },
-    "Rel-17/38_series/38300-hh0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38300-hh0.zip"
+    "Rel-17/38_series/38300-hi0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38300-hi0.zip"
     },
     "Rel-17/38_series/38304-hb0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38304-hb0.zip"
@@ -31978,8 +31978,8 @@
     "Rel-17/38_series/38305-h80.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38305-h80.zip"
     },
-    "Rel-17/38_series/38306-hh0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38306-hh0.zip"
+    "Rel-17/38_series/38306-hi0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38306-hi0.zip"
     },
     "Rel-17/38_series/38307-he0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38307-he0.zip"
@@ -31987,8 +31987,8 @@
     "Rel-17/38_series/38314-h50.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38314-h50.zip"
     },
-    "Rel-17/38_series/38321-hf0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38321-hf0.zip"
+    "Rel-17/38_series/38321-hg0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38321-hg0.zip"
     },
     "Rel-17/38_series/38322-h40.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-17/38_series/38322-h40.zip"
@@ -33427,8 +33427,8 @@
     "Rel-18/23_series/23501-ic0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/23_series/23501-ic0.zip"
     },
-    "Rel-18/23_series/23502-ie0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/23_series/23502-ie0.zip"
+    "Rel-18/23_series/23502-if0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/23_series/23502-if0.zip"
     },
     "Rel-18/23_series/23503-ic0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/23_series/23503-ic0.zip"
@@ -35908,8 +35908,8 @@
     "Rel-18/29_series/29586-i10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/29_series/29586-i10.zip"
     },
-    "Rel-18/29_series/29591-ib0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/29_series/29591-ib0.zip"
+    "Rel-18/29_series/29591-ic0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/29_series/29591-ic0.zip"
     },
     "Rel-18/29_series/29594-i40.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/29_series/29594-i40.zip"
@@ -36484,8 +36484,8 @@
     "Rel-18/33_series/33107-i00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33107-i00.zip"
     },
-    "Rel-18/33_series/33108-i00.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33108-i00.zip"
+    "Rel-18/33_series/33108-i10.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33108-i10.zip"
     },
     "Rel-18/33_series/33110-i00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33110-i00.zip"
@@ -36505,8 +36505,8 @@
     "Rel-18/33_series/33127-if0.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33127-if0.zip"
     },
-    "Rel-18/33_series/33128-ih0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33128-ih0.zip"
+    "Rel-18/33_series/33128-ii0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33128-ii0.zip"
     },
     "Rel-18/33_series/33141-i00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/33_series/33141-i00.zip"
@@ -36787,17 +36787,17 @@
     "Rel-18/34_series/34131-i00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34131-i00.zip"
     },
-    "Rel-18/34_series/34229-1-i11.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-1-i11.zip"
+    "Rel-18/34_series/34229-1-i20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-1-i20.zip"
     },
-    "Rel-18/34_series/34229-2-i10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-2-i10.zip"
+    "Rel-18/34_series/34229-2-i20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-2-i20.zip"
     },
-    "Rel-18/34_series/34229-3-i30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-3-i30.zip"
+    "Rel-18/34_series/34229-3-i40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-3-i40.zip"
     },
-    "Rel-18/34_series/34229-5-i10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-5-i10.zip"
+    "Rel-18/34_series/34229-5-i20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34229-5-i20.zip"
     },
     "Rel-18/34_series/34926-i00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/34_series/34926-i00.zip"
@@ -37429,8 +37429,8 @@
     "Rel-18/38_series/38215-i50.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38215-i50.zip"
     },
-    "Rel-18/38_series/38300-ib0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38300-ib0.zip"
+    "Rel-18/38_series/38300-ic0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38300-ic0.zip"
     },
     "Rel-18/38_series/38304-i60.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38304-i60.zip"
@@ -37438,8 +37438,8 @@
     "Rel-18/38_series/38305-i80.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38305-i80.zip"
     },
-    "Rel-18/38_series/38306-ib0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38306-ib0.zip"
+    "Rel-18/38_series/38306-ic0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38306-ic0.zip"
     },
     "Rel-18/38_series/38307-i70.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38307-i70.zip"
@@ -37447,8 +37447,8 @@
     "Rel-18/38_series/38314-i00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38314-i00.zip"
     },
-    "Rel-18/38_series/38321-ia0.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38321-ia0.zip"
+    "Rel-18/38_series/38321-ib0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38321-ib0.zip"
     },
     "Rel-18/38_series/38322-i20.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-18/38_series/38322-i20.zip"
@@ -38788,8 +38788,8 @@
     "Rel-19/23_series/23226-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23226-j00.zip"
     },
-    "Rel-19/23_series/23228-j80.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23228-j80.zip"
+    "Rel-19/23_series/23228-j90.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23228-j90.zip"
     },
     "Rel-19/23_series/23231-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23231-j00.zip"
@@ -38938,8 +38938,8 @@
     "Rel-19/23_series/23501-j90.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23501-j90.zip"
     },
-    "Rel-19/23_series/23502-j90.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23502-j90.zip"
+    "Rel-19/23_series/23502-ja0.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23502-ja0.zip"
     },
     "Rel-19/23_series/23503-j80.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/23_series/23503-j80.zip"
@@ -41422,8 +41422,8 @@
     "Rel-19/29_series/29586-j30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/29_series/29586-j30.zip"
     },
-    "Rel-19/29_series/29591-j70.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/29_series/29591-j70.zip"
+    "Rel-19/29_series/29591-j80.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/29_series/29591-j80.zip"
     },
     "Rel-19/29_series/29594-j30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/29_series/29594-j30.zip"
@@ -41983,8 +41983,8 @@
     "Rel-19/33_series/33107-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33107-j00.zip"
     },
-    "Rel-19/33_series/33108-j00.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33108-j00.zip"
+    "Rel-19/33_series/33108-j10.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33108-j10.zip"
     },
     "Rel-19/33_series/33110-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33110-j00.zip"
@@ -41998,14 +41998,14 @@
     "Rel-19/33_series/33122-j40.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33122-j40.zip"
     },
-    "Rel-19/33_series/33126-j30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33126-j30.zip"
+    "Rel-19/33_series/33126-j40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33126-j40.zip"
     },
-    "Rel-19/33_series/33127-j80.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33127-j80.zip"
+    "Rel-19/33_series/33127-j90.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33127-j90.zip"
     },
-    "Rel-19/33_series/33128-j80.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33128-j80.zip"
+    "Rel-19/33_series/33128-j90.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33128-j90.zip"
     },
     "Rel-19/33_series/33141-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/33_series/33141-j00.zip"
@@ -42952,17 +42952,17 @@
     "Rel-19/38_series/38291-j30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38291-j30.zip"
     },
-    "Rel-19/38_series/38300-j40.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38300-j40.zip"
+    "Rel-19/38_series/38300-j50.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38300-j50.zip"
     },
     "Rel-19/38_series/38304-j30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38304-j30.zip"
     },
-    "Rel-19/38_series/38305-j30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38305-j30.zip"
+    "Rel-19/38_series/38305-j40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38305-j40.zip"
     },
-    "Rel-19/38_series/38306-j40.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38306-j40.zip"
+    "Rel-19/38_series/38306-j50.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38306-j50.zip"
     },
     "Rel-19/38_series/38307-j60.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38307-j60.zip"
@@ -42970,8 +42970,8 @@
     "Rel-19/38_series/38314-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38314-j00.zip"
     },
-    "Rel-19/38_series/38321-j40.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38321-j40.zip"
+    "Rel-19/38_series/38321-j50.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38321-j50.zip"
     },
     "Rel-19/38_series/38322-j30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/38_series/38322-j30.zip"
@@ -43642,6 +43642,9 @@
     "Rel-19/55_series/55919-j00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-19/55_series/55919-j00.zip"
     },
+    "Rel-20/21_series/21801-k00.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/21_series/21801-k00.zip"
+    },
     "Rel-20/21_series/21900-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/21_series/21900-k00.zip"
     },
@@ -43702,20 +43705,20 @@
     "Rel-20/23_series/23122-k10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23122-k10.zip"
     },
-    "Rel-20/23_series/23137-k00.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23137-k00.zip"
+    "Rel-20/23_series/23137-k10.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23137-k10.zip"
     },
     "Rel-20/23_series/23167-k10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23167-k10.zip"
     },
-    "Rel-20/23_series/23203-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23203-k10.zip"
+    "Rel-20/23_series/23203-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23203-k20.zip"
     },
     "Rel-20/23_series/23222-k10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23222-k10.zip"
     },
-    "Rel-20/23_series/23228-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23228-k10.zip"
+    "Rel-20/23_series/23228-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23228-k20.zip"
     },
     "Rel-20/23_series/23247-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23247-k00.zip"
@@ -43723,8 +43726,8 @@
     "Rel-20/23_series/23255-k10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23255-k10.zip"
     },
-    "Rel-20/23_series/23272-k00.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23272-k00.zip"
+    "Rel-20/23_series/23272-k10.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23272-k10.zip"
     },
     "Rel-20/23_series/23280-k51.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23280-k51.zip"
@@ -43744,14 +43747,14 @@
     "Rel-20/23_series/23287-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23287-k00.zip"
     },
-    "Rel-20/23_series/23288-k20.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23288-k20.zip"
+    "Rel-20/23_series/23288-k30.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23288-k30.zip"
     },
     "Rel-20/23_series/23289-k30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23289-k30.zip"
     },
-    "Rel-20/23_series/23304-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23304-k10.zip"
+    "Rel-20/23_series/23304-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23304-k20.zip"
     },
     "Rel-20/23_series/23366-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23366-k00.zip"
@@ -43759,8 +43762,8 @@
     "Rel-20/23_series/23367-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23367-k00.zip"
     },
-    "Rel-20/23_series/23369-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23369-k10.zip"
+    "Rel-20/23_series/23369-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23369-k20.zip"
     },
     "Rel-20/23_series/23370-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23370-k00.zip"
@@ -43774,8 +43777,8 @@
     "Rel-20/23_series/23392-k10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23392-k10.zip"
     },
-    "Rel-20/23_series/23401-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23401-k10.zip"
+    "Rel-20/23_series/23401-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23401-k20.zip"
     },
     "Rel-20/23_series/23433-k40.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23433-k40.zip"
@@ -43798,14 +43801,14 @@
     "Rel-20/23_series/23482-k30.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23482-k30.zip"
     },
-    "Rel-20/23_series/23501-k30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23501-k30.zip"
+    "Rel-20/23_series/23501-k40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23501-k40.zip"
     },
-    "Rel-20/23_series/23502-k30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23502-k30.zip"
+    "Rel-20/23_series/23502-k40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23502-k40.zip"
     },
-    "Rel-20/23_series/23503-k30.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23503-k30.zip"
+    "Rel-20/23_series/23503-k40.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23503-k40.zip"
     },
     "Rel-20/23_series/23527-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/23_series/23527-k00.zip"
@@ -44428,8 +44431,8 @@
     "Rel-20/29_series/29586-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29586-k00.zip"
     },
-    "Rel-20/29_series/29591-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29591-k10.zip"
+    "Rel-20/29_series/29591-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29591-k20.zip"
     },
     "Rel-20/29_series/29594-k00.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29594-k00.zip"
@@ -44502,6 +44505,9 @@
     },
     "Rel-20/33_series/33117-k20.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/33_series/33117-k20.zip"
+    },
+    "Rel-20/33_series/33126-k00.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/33_series/33126-k00.zip"
     },
     "Rel-20/33_series/33180-k10.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/33_series/33180-k10.zip"
@@ -51348,6 +51354,6 @@
     }
   },
   "initialized": true,
-  "last_successful_check_utc": "2026-12-17T13:00:20+00:00",
+  "last_successful_check_utc": "2026-12-17T20:36:06+00:00",
   "root_url": "https://www.3gpp.org/ftp/Specs/latest"
 }
