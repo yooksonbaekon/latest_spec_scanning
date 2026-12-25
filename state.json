@@ -44323,8 +44323,8 @@
     "Rel-20/29_series/29521-k20.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29521-k20.zip"
     },
-    "Rel-20/29_series/29522-k10.zip": {
-      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29522-k10.zip"
+    "Rel-20/29_series/29522-k20.zip": {
+      "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29522-k20.zip"
     },
     "Rel-20/29_series/29523-k20.zip": {
       "url": "https://www.3gpp.org/ftp/Specs/latest/Rel-20/29_series/29523-k20.zip"
@@ -51429,6 +51429,6 @@
     }
   },
   "initialized": true,
-  "last_successful_check_utc": "2026-12-24T21:20:06+00:00",
+  "last_successful_check_utc": "2026-12-25T13:43:20+00:00",
   "root_url": "https://www.3gpp.org/ftp/Specs/latest"
 }
